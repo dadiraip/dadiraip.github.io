@@ -24,6 +24,8 @@
     .sound h3 { margin:0 0 4px; font-size:1.25rem; }
     .sound p { margin:0 0 18px; color:var(--muted); font-family:Arial,sans-serif; font-size:.85rem; }
     audio { width:100%; }
+    .recording { margin-top:64px; }
+    .recording .sound { max-width:100%; }
     .back { text-align:center; margin-top:60px; font-family:Arial,sans-serif; }
     .back a { color:var(--ink); font-weight:bold; text-decoration-color:var(--gold); text-decoration-thickness:3px; text-underline-offset:5px; }
     footer { border-top:1px solid #d8ddd6; padding:28px; text-align:center; font-family:Arial,sans-serif; color:var(--muted); font-size:.8rem; }
@@ -36,7 +38,7 @@
     <div class="intro">
       <p class="eyebrow">Portfolio · Audio Production</p>
       <h1>Audio Production</h1>
-      <p class="subtitle">Self-generated sound effects. Press play to listen.</p>
+      <p class="subtitle">Sound effects and a voice recording. Press play to listen.</p>
     </div>
   </header>
   <main>
@@ -58,6 +60,14 @@
         <audio controls preload="metadata" src="audio/washing-soap-plastic.mp3" aria-label="Washing Soap Plastic sound effect"></audio>
       </article>
     </div>
+    <section class="recording" aria-labelledby="rec-h">
+      <h2 class="label" id="rec-h">Voice recording</h2>
+      <article class="sound">
+        <h3>Audiobook Recording</h3>
+        <p>Audiobook narration recorded by Dadirai Pise</p>
+        <audio controls preload="metadata" src="audio/audiobook-recording.mp3" aria-label="Audiobook recording by Dadirai Pise"></audio>
+      </article>
+    </section>
     <p class="back"><a href="index.html">Back to portfolio</a></p>
   </main>
   <footer>© 2026 Dadirai Pise · Communication Science Portfolio</footer>
